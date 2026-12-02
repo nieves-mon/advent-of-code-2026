@@ -1,0 +1,25 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "my solutions to advent of code 2026",
+  "keywords": [
+    "advent-of-code"
+  ],
+  "homepage": "https://github.com/nieves-mon/advent-of-code-2026#readme",
+  "bugs": {
+    "url": "https://github.com/nieves-mon/advent-of-code-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nieves-mon/advent-of-code-2026.git"
+  },
+  "license": "MIT",
+  "author": "Nieves Montoya",
+  "type": "module",
+  "scripts": {
+    "solve": "bash solve.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
