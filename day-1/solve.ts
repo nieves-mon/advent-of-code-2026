@@ -20,7 +20,17 @@ const partOne = (puzzleInput: number[]) => {
     .slice(0, 3)
     .reduce((product, [n]) => product * n, 1);
 };
-const partTwo = (puzzleInput: number[]) => {};
+const partTwo = (puzzleInput: number[]) => {
+  const counts = new Map<number, number>();
+  for (const n of puzzleInput) {
+    counts.set(n, (counts.get(n) ?? 0) + 1);
+  }
+
+  return [...counts.entries()]
+    .sort((a, b) => a[1] - b[1])
+    .slice(0, 3)
+    .reduce((product, [n]) => product * n, 1);
+};
 
 const main = () => {
   const puzzleInput = getInput();
