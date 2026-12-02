@@ -10,8 +10,8 @@ if [ ! -f "$day/solve.ts" ]; then
   exit 1
 fi
 
-if [ ! -f "$day/puzzle-input.txt" ]; then
-  echo "$day/puzzle-input.txt not found"
+if [ ! -f "$day/input.txt" ]; then
+  echo "$day/input.txt not found"
   exit 1
 fi
 
