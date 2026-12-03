@@ -6,3 +6,8 @@ My solutions for Advent of Code 2026
 
 - [x] Part 1
 - [x] Part 2
+
+## Day 2: Fulminating Farmland
+
+- [x] Part 1
+- [ ] Part 2
